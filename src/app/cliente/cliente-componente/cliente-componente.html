@@ -1,0 +1,40 @@
+<p>cliente-componente works!</p>
+<main> <!-- Define a área principal do conteúdo da página (semântica HTML5, melhora acessibilidade e organização) -->
+    <section> <!-- Cria uma secção lógica dentro do conteúdo principal, útil para estruturar formulários ou blocos -->
+      <form action=""> <!-- Define um formulário HTML; o action vazio indica que o envio será tratado pelo Angular ou JavaScript -->
+        <div class="row"> <!-- Cria uma linha do grid do Bootstrap para organizar os campos em colunas -->
+          <div class="col-md-6"> <!-- Define uma coluna que ocupa 6 de 12 colunas em ecrãs médios ou maiores -->
+            <label for="nome" class="form-label">Nome</label> <!-- Rótulo do campo Nome, ligado ao input pelo atributo for -->
+            <input type="text" id="nome" name="nome" class="form-control"> <!-- Campo de texto para digitar o nome, estilizado pelo Bootstrap -->
+          </div> <!-- Fecha a coluna do campo Nome -->
+          <div class="col-md-6"> <!-- Define outra coluna de 6 colunas no grid do Bootstrap -->
+            <label for="sobrenome" class="form-label">Sobrenome</label> <!-- Rótulo do campo Sobrenome, associado ao input -->
+            <input type="text" id="sobrenome" name="sobrenome" class="form-control"> <!-- Campo de texto para o sobrenome -->
+          </div> <!-- Fecha a coluna do campo Sobrenome -->
+        </div> <!-- Fecha a primeira linha do grid -->
+
+        <div class="row"> <!-- Cria uma nova linha do grid para organizar os próximos campos -->
+          <div class="col-md-4"> <!-- Coluna que ocupa 4 de 12 colunas (1/3 da largura) -->
+            <label for="idade" class="form-label">Idade</label> <!-- Rótulo do campo Idade -->
+            <input type="number" id="idade" name="idade" class="form-control"> <!-- Campo numérico para a idade -->
+          </div> <!-- Fecha a coluna da Idade -->
+
+          <div class="col-md-4"> <!-- Outra coluna de 4 colunas no grid -->
+            <label for="email" class="form-label">Email</label> <!-- Rótulo do campo Email -->
+            <input type="email" id="email" name="email" class="form-control"> <!-- Campo de email com validação automática do HTML5 -->
+          </div> <!-- Fecha a coluna do Email -->
+
+          <div class="col-md-4"> <!-- Terceira coluna de 4 colunas, completando a linha -->
+            <label for="telefone" class="form-label">Telefone</label> <!-- Rótulo do campo Telefone -->
+            <input type="tel" id="telefone" name="telefone" class="form-control"> <!-- Campo de telefone, optimizado para teclados móveis -->
+          </div> <!-- Fecha a coluna do Telefone -->
+
+          <div class="col-12 mt-3"> <!-- Coluna que ocupa 100% da largura e adiciona margem superior -->
+            <button class="btn btn-primary me-2" type="submit">Cadastrar</button> <!-- Botão azul que envia o formulário -->
+            <button class="btn btn-danger" type="reset">Limpar</button> <!-- Botão vermelho que limpa todos os campos do formulário -->
+          </div> <!-- Fecha a coluna dos botões -->
+        </div> <!-- Fecha a segunda linha do grid -->
+      </form> <!-- Fecha o formulário -->
+    </section> <!-- Fecha a secção -->
+  </main> <!-- Fecha o conteúdo principal -->
+  

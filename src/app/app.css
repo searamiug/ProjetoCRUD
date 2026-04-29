@@ -1,0 +1,6 @@
+.card{ /* Define o estilo para todos os elementos que usam a classe .card (muito comum em layouts com Bootstrap) */
+    background-color: var(--secondarybackgroud-color); /* Define a cor de fundo do card usando uma variável CSS global */
+    color: var(--secondary-text-color); /* Define a cor do texto do card usando a variável de texto secundária */
+    border: 1px solid #fff; /* Cria uma borda branca de 1 pixel ao redor do card */
+    border-radius: 8px; /* Arredonda os cantos do card para um visual mais moderno e agradável */
+} /* Fecha o bloco de estilos da classe .card */

@@ -1,13 +1,30 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>PrimeiraAplicacao</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
-<body>
-  <app-root></app-root>
-</body>
-</html>
+<!doctype html> <!-- Define o tipo de documento como HTML5, garantindo que o navegador use o modo padrão moderno -->
+<html lang="en"> <!-- Abre o documento HTML e define o idioma principal como inglês (acessibilidade e SEO) -->
+
+<head> <!-- Início da secção head, onde ficam metadados e configurações globais da página -->
+  <meta charset="utf-8"> <!-- Define a codificação de caracteres como UTF-8, permitindo acentos e caracteres especiais -->
+  <title>Primeira Aplicação</title> <!-- Define o título da página que aparece no separador do navegador -->
+  <base href="/"> <!-- Define a base das rotas da aplicação Angular, essencial para o Router funcionar correctamente -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Garante que o layout se adapta a dispositivos móveis (responsividade) -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico"> <!-- Define o ícone (favicon) mostrado no separador do navegador -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous"
+  > <!-- Importa o CSS do Bootstrap via CDN para usar estilos prontos e responsivos -->
+</head> <!-- Fecha a secção head -->
+
+<body> <!-- Início do corpo da página, onde o conteúdo visível é renderizado -->
+  <div class="container"> <!-- Container do Bootstrap que centraliza e organiza o layout da aplicação -->
+    <app-root></app-root> <!-- Componente raiz do Angular; toda a aplicação é renderizada dentro desta tag -->
+  </div> <!-- Fecha o container -->
+
+  <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+    crossorigin="anonymous"
+  ></script> <!-- Importa o JavaScript do Bootstrap (modais, dropdowns, etc.) -->
+</body> <!-- Fecha o corpo da página -->
+
+</html> <!-- Fecha o documento HTML -->

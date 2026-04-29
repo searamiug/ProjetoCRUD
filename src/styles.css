@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap'); /* Importa fontes do Google Fonts (Merriweather e Ubuntu) para serem usadas no site */
+
+:root{ /* Define variáveis CSS globais, acessíveis em toda a aplicação (boa prática de Clean Code) */
+    --primary-color: #e1f2f3; /* Cor primária usada como base visual do sistema */
+    --secondary-color: #3d95d4; /* Cor secundária usada para destaques e elementos importantes */
+    --primarybackgroud-color: #76b5f0; /* Cor principal de fundo da aplicação */
+    --secondarybackgroud-color:#cee6dcfe; /* Cor secundária de fundo para áreas alternativas */
+    --primary-text-color:#4127ea; /* Cor principal do texto */
+    --secondary-text-color:#000000; /* Cor secundária do texto (normalmente para contraste) */
+
+} /* Fecha a definição das variáveis globais */
+
+body{ /* Estiliza o elemento body, afectando toda a página */
+    background-color: var(--primarybackgroud-color); /* Aplica a cor de fundo usando a variável global definida no :root */
+    color: var(--primary-text-color); /* Define a cor padrão do texto usando variável CSS */
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte padrão do site, com fallback caso alguma não exista */
+} /* Fecha o estilo do body */
